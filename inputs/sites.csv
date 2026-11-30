@@ -1,0 +1,4 @@
+id,name,lon,lat,source
+upper,Upper Dry Lakes,-111.624,35.254,Published station coordinates rounded to 0.001 degree
+linda,Linda Vista Avenue study outlet,-111.6252861111,35.2229833333,Schenk et al. 2025 section 3
+route66,Route 66 gauge,-111.616,35.202,Published station coordinates rounded to 0.001 degree

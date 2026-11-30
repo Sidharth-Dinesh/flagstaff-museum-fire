@@ -1,0 +1,4 @@
+site_id,site_name,fine_resolution_m,coarse_resolution_m,overlap_fraction,fine_area_ac,coarse_area_ac,fine_steep_burn_ac,coarse_steep_burn_ac,fine_on_upper_trace,coarse_on_upper_trace,boundary_hit
+upper,Upper Dry Lakes,30,60,0.9517739210566734,1426.8853147439995,1399.3083541722638,305.57051472229665,220.6156845738852,True,True,False
+linda,Linda Vista Avenue study outlet,30,60,0.6588235294117647,16.234823562392762,15.122849345790517,0.0,0.0,False,False,False
+route66,Route 66 gauge,30,60,0.10298788961683542,4472.582694017546,469.6979090927878,431.6683908849911,0.0,True,False,False
