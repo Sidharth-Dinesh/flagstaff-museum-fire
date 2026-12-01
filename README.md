@@ -2,6 +2,8 @@
 
 This project follows Spruce Wash from the 2019 Museum Fire footprint toward Flagstaff. It asks how the map of upstream land changes when the terrain grid changes, and where satellite observations show the strongest landscape change around the fire.
 
+![Preview of the site](flagstaff-museum-fire-preview.gif)
+
 ## Try the map
 
 Clone or download this repository and open [index.html](index.html) in a browser. All map layers are bundled with the page and work offline.
